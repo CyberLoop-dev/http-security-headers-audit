@@ -19,9 +19,9 @@ A read-only Python CLI that inspects a saved HTTP response-header dump and repor
 No hosted demo is configured. Run the project locally using the steps below.
 
 ## 🚀 Quick Start
-1. Save response headers as plain text, one `Name: value` header per line.
-2. Run `python -m http_security_headers_audit headers.txt`.
-3. Add `--json` for a machine-readable report.
+1. Install the package: `python -m pip install -e .`.
+2. Save response headers as plain text, one `Name: value` header per line.
+3. Run `python -m http_security_headers_audit headers.txt` (add `--json` for JSON output).
 
 ## 🧰 Tech Stack
 - Python 3.10+ standard library
